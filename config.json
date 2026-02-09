@@ -1,0 +1,15 @@
+{
+    "version": "5.0",
+    "name": "WHYCRY",
+    "author": "BeduSec",
+    "default_mode": "hybrid",
+    "web_port": 5000,
+    "ssl_enabled": true,
+    "encryption_level": "quantum",
+    "stealth_mode": true,
+    "auto_update": true,
+    "log_level": "INFO",
+    "max_targets": 1000,
+    "session_timeout": 3600,
+    "backup_interval": 300
+}
